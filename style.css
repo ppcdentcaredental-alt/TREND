@@ -1,0 +1,262 @@
+:root {
+    --header-bg: #2d3e33;
+    --avg-header-bg: #0096c7;
+    --border-color: #444;
+    --text-color: #333;
+    --row-alt: #f4f6f8;
+    --row-hover: #e9ecef;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f0f2f5;
+    margin: 0;
+    padding: 20px;
+    color: var(--text-color);
+}
+
+.container {
+    max-width: 100%;
+    padding: 0 40px;
+    margin: 0 auto;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.logo h1 {
+    font-size: 2rem;
+    color: #444;
+}
+
+.logo span {
+    color: var(--avg-header-bg);
+}
+
+/* Upload */
+.upload-section {
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+}
+
+.upload-card {
+    background: white;
+    border: 2px dashed #ccc;
+    border-radius: 12px;
+    padding: 40px;
+    text-align: center;
+    width: 100%;
+    max-width: 500px;
+}
+
+.upload-icon {
+    width: 48px;
+    height: 48px;
+    color: #666;
+    margin-bottom: 16px;
+}
+
+/* Table Controls */
+.table-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    background: white;
+    padding: 15px 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.controls {
+    display: flex;
+    gap: 15px;
+}
+
+.custom-select {
+    padding: 8px 16px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    outline: none;
+}
+
+.btn {
+    padding: 8px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    border: none;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s;
+}
+
+.btn-primary { background: var(--avg-header-bg); color: white; }
+.btn-primary:hover { background: #0077a0; }
+.btn-success { background: #10b981; color: white; }
+.btn-success:hover { background: #059669; }
+.btn-outline { background: white; border: 1px solid #ddd; }
+.btn-outline:hover { background: #f9fafb; }
+
+/* Table */
+.report-container {
+    background: white;
+    overflow-x: auto;
+    border: 1px solid var(--border-color);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    margin-bottom: 50px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 18px;
+    table-layout: fixed;
+}
+
+th, td {
+    border: 1px solid var(--border-color);
+    text-align: center;
+}
+
+th {
+    padding: 12px 8px;
+}
+
+td {
+    padding: 12px 8px;
+}
+
+.main-header th {
+    background-color: var(--header-bg);
+    color: white;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.main-header .avg-header {
+    background-color: var(--avg-header-bg);
+}
+
+.sub-header th {
+    background-color: #d1d5db;
+    color: #374151;
+    font-weight: 700;
+}
+
+.sub-header .red-text {
+    color: #b91c1c;
+}
+
+/* Rows */
+tbody tr:nth-child(even) {
+    background-color: #cbd5e1;
+}
+
+tbody tr:nth-child(odd) {
+    background-color: #f1f5f9;
+}
+
+tbody tr:hover {
+    background-color: #94a3b8;
+}
+
+td:first-child { text-align: left; padding-left: 20px; font-weight: 600; width: 350px; }
+/* Date columns and others can use default or you can specify if needed, 
+   but previously they didn't have specific width in these selectors */
+
+.hidden { display: none !important; }
+
+/* Loader */
+.loader-overlay {
+    position: fixed;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(255,255,255,0.8);
+    display: flex; justify-content: center; align-items: center;
+    z-index: 999;
+}
+
+.spinner {
+    width: 40px; height: 40px;
+    border: 4px solid #f3f3f3;
+    border-top: 4px solid var(--avg-header-bg);
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin { to { transform: rotate(360deg); } }
+
+/* Print Styles */
+@media print {
+    @page {
+        margin: 1.5cm;
+        size: A4 landscape;
+    }
+    body {
+        background-color: white !important;
+        margin: 0;
+        padding: 0;
+        font-size: 10pt !important;
+        overflow: hidden;
+    }
+    .upload-section, .table-actions, header {
+        display: none !important;
+    }
+    .container {
+        padding: 0;
+        max-width: 100%;
+    }
+    .report-container {
+        border: none;
+        box-shadow: none;
+    }
+    table {
+        width: 100%;
+        line-height: 1;
+        font-size: 8.5pt !important;
+        page-break-inside: avoid;
+    }
+    th, td {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+        border: 1pt solid #000 !important;
+    }
+    
+    th {
+        padding: 3px 5px !important;
+    }
+    
+    td {
+        padding: 4px 10px !important;
+        font-size: 8pt !important;
+    }
+    .main-header th {
+        background-color: var(--header-bg) !important;
+        color: white !important;
+    }
+    .main-header .avg-header {
+        background-color: var(--avg-header-bg) !important;
+        color: white !important;
+    }
+    .sub-header th {
+        background-color: #d1d5db !important;
+        color: #000 !important;
+    }
+    tbody tr:nth-child(even) {
+        background-color: #cbd5e1 !important;
+    }
+    tbody tr:nth-child(odd) {
+        background-color: #f1f5f9 !important;
+    }
+    .sub-header .red-text {
+        color: #b91c1c !important;
+    }
+    td:nth-child(2) {
+        padding-left: 8px !important;
+    }
+}
+

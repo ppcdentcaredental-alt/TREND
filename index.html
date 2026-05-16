@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trend Analysis Report</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+    <main class="container">
+        <header>
+            <div class="logo">
+                <h1>Performance<span>Report</span></h1>
+            </div>
+        </header>
+
+        <section class="upload-section" id="upload-zone">
+            <div class="upload-card">
+                <i data-lucide="upload-cloud" class="upload-icon"></i>
+                <h3>Upload Excel Report</h3>
+                <input type="file" id="fileInput" accept=".xlsx, .xls" hidden>
+                <button class="btn btn-primary" onclick="document.getElementById('fileInput').click()">Select
+                    File</button>
+            </div>
+        </section>
+
+        <section class="dashboard-section hidden" id="dashboard">
+            <div class="table-actions">
+                <h2 id="reportTitle">Shift A Performance Trend</h2>
+                <div class="controls">
+                    <select id="shiftSelector" class="custom-select">
+                        <!-- Options will be populated by JS -->
+                    </select>
+                    <button class="btn btn-primary" id="printBtn">Print Report</button>
+                    <button class="btn btn-success" id="downloadBtn">
+                        <i data-lucide="download" style="width: 16px; height: 16px; margin-right: 8px;"></i>
+                        Download Excel
+                    </button>
+                    <button class="btn btn-outline" id="resetBtn">New Upload</button>
+                </div>
+            </div>
+
+            <div class="report-container">
+                <table id="trendTable">
+                    <thead>
+                        <tr class="main-header">
+                            <th rowspan="2">Department</th>
+                            <th colspan="2" id="date1" class="date-header">Date 1</th>
+                            <th colspan="2" id="date2" class="date-header">Date 2</th>
+                            <th colspan="2" id="date3" class="date-header">Date 3</th>
+                            <th colspan="2" class="avg-header">Average</th>
+                        </tr>
+                        <tr class="sub-header">
+                            <th>Target</th>
+                            <th>Achieved</th>
+                            <th>Target</th>
+                            <th>Achieved</th>
+                            <th>Target</th>
+                            <th>Achieved</th>
+                            <th class="red-text">Target</th>
+                            <th class="red-text">Achieved</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tableBody"></tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <div id="loader" class="loader-overlay hidden">
+        <div class="spinner"></div>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>
