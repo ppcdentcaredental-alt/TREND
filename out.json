@@ -1,0 +1,1153 @@
+{
+  "data": {
+    "A": [
+      {
+        "avg_achieved": 1088.3333333333333,
+        "avg_target": 1983.3333333333333,
+        "department": "REGISTRATION",
+        "trends": [
+          {
+            "achieved": 1065.0,
+            "date": "18-04-2026",
+            "target": 2000.0
+          },
+          {
+            "achieved": 1121.0,
+            "date": "11-04-2026",
+            "target": 2000.0
+          },
+          {
+            "achieved": 1079.0,
+            "date": "04-04-2026",
+            "target": 1950.0
+          }
+        ]
+      },
+      {
+        "avg_achieved": 384.3333333333333,
+        "avg_target": 433.3333333333333,
+        "department": "MODEL PREPARATION ",
+        "trends": [
+          {
+            "achieved": 341.0,
+            "date": "18-04-2026",
+            "target": 450.0
+          },
+          {
+            "achieved": 371.0,
+            "date": "11-04-2026",
+            "target": 400.0
+          },
+          {
+            "achieved": 441.0,
+            "date": "04-04-2026",
+            "target": 450.0
+          }
+        ]
+      },
+      {
+        "avg_achieved": 172.0,
+        "avg_target": 258.3333333333333,
+        "department": "WAX WORK ",
+        "trends": [
+          {
+            "achieved": 204.0,
+            "date": "18-04-2026",
+            "target": 225.0
+          },
+          {
+            "achieved": 132.0,
+            "date": "11-04-2026",
+            "target": 250.0
+          },
+          {
+            "achieved": 180.0,
+            "date": "04-04-2026",
+            "target": 300.0
+          }
+        ]
+      },
+      {
+        "avg_achieved": 0.0,
+        "avg_target": 0.0,
+        "department": "INVESTING",
+        "trends": [
+          {
+            "achieved": 0.0,
+            "date": "18-04-2026",
+            "target": 0.0
+          },
+          {
+            "achieved": 0.0,
+            "date": "11-04-2026",
+            "target": 0.0
+          },
+          {
+            "achieved": 0.0,
+            "date": "04-04-2026",
+            "target": 0.0
+          }
+        ]
+      },
+      {
+        "avg_achieved": 593.3333333333334,
+        "avg_target": 583.3333333333334,
+        "department": "CAD MLS",
+        "trends": [
+          {
+            "achieved": 567.0,
+            "date": "18-04-2026",
+            "target": 650.0
+          },
+          {
+            "achieved": 523.0,
+            "date": "11-04-2026",
+            "target": 500.0
+          },
+          {
+            "achieved": 690.0,
+            "date": "04-04-2026",
+            "target": 600.0
+          }
+        ]
+      },
+      {
+        "avg_achieved": 376.3333333333333,
+        "avg_target": 500.0,
+        "department": "CAD MF",
+        "trends": [
+          {
+            "achieved": 443.0,
+            "date": "18-04-2026",
+            "target": 550.0
+          },
+          {
+            "achieved": 311.0,
+            "date": "11-04-2026",
+            "target": 450.0
+          },
+          {
+            "achieved": 375.0,
+            "date": "04-04-2026",
+            "target": 500.0
+          }
+        ]
+      },
+      {
+        "avg_achieved": 106.66666666666667,
+        "avg_target": 258.3333333333333,
+        "department": "CASTING",
+        "trends": [
+          {
+            "achieved": 113.0,
+            "date": "18-04-2026",
+            "target": 225.0
+          },
+          {
+            "achieved": 94.0,
+            "date": "11-04-2026",
+            "target": 250.0
+          },
+          {
+            "achieved": 113.0,
+            "date": "04-04-2026",
+            "target": 300.0
+          }
+        ]
+      },
+      {
+        "avg_achieved": 757.6666666666666,
+        "avg_target": 766.6666666666666,
+        "department": "PPS",
+        "trends": [
+          {
+            "achieved": 551.0,
+            "date": "18-04-2026",
+            "target": 750.0
+          },
+          {
+            "achieved": 619.0,
+            "date": "11-04-2026",
+            "target": 700.0
+          },
+          {
+            "achieved": 1103.0,
+            "date": "04-04-2026",
+            "target": 850.0
+          }
+        ]
+      },
+      {
+        "avg_achieved": 640.0,
+        "avg_target": 683.3333333333334,
+        "department": "CAD CIO",
+        "trends": [
+          {
+            "achieved": 528.0,
+            "date": "18-04-2026",
+            "target": 700.0
+          },
+          {
+            "achieved": 616.0,
+            "date": "11-04-2026",
+            "target": 650.0
+          },
+          {
+            "achieved": 776.0,
+            "date": "04-04-2026",
+            "target": 700.0
+          }
+        ]
+      },
+      {
+        "avg_achieved": 401.6666666666667,
+        "avg_target": 458.3333333333333,
+        "department": "3D-PRINTING (Job Cards)",
+        "trends": [
+          {
+            "achieved": 487.0,
+            "date": "18-04-2026",
+            "target": 475.0
+          },
+          {
+            "achieved": 425.0,
+            "date": "11-04-2026",
+            "target": 450.0
+          },
+          {
+            "achieved": 293.0,
+            "date": "04-04-2026",
+            "target": 450.0
+          }
+        ]
+      },
+      {
+        "avg_achieved": 73.0,
+        "avg_target": 150.0,
+        "department": "AI CAD",
+        "trends": [
+          {
+            "achieved": 72.0,
+            "date": "18-04-2026",
+            "target": 150.0
+          },
+          {
+            "achieved": 82.0,
+            "date": "11-04-2026",
+            "target": 150.0
+          },
+          {
+            "achieved": 65.0,
+            "date": "04-04-2026",
+            "target": 150.0
+          }
+        ]
+      },
+      {
+        "avg_achieved": 73.66666666666667,
+        "avg_target": 128.33333333333334,
+        "department": "CAD EMAX",
+        "trends": [
+          {
+            "achieved": 100.0,
+            "date": "18-04-2026",
+            "target": 130.0
+          },
+          {
+            "achieved": 54.0,
+            "date": "11-04-2026",
+            "target": 130.0
+          },
+          {
+            "achieved": 67.0,
+            "date": "04-04-2026",
+            "target": 125.0
+          }
+        ]
+      },
+      {
+        "avg_achieved": 327.3333333333333,
+        "avg_target": 600.0,
+        "department": "CAM MILLING",
+        "trends": [
+          {
+            "achieved": 409.0,
+            "date": "18-04-2026",
+            "target": 600.0
+          },
+          {
+            "achieved": 299.0,
+            "date": "11-04-2026",
+            "target": 600.0
+          },
+          {
+            "achieved": 274.0,
+            "date": "04-04-2026",
+            "target": 600.0
+          }
+        ]
+      },
+      {
+        "avg_achieved": 646.3333333333334,
+        "avg_target": 658.3333333333334,
+        "department": "LASERING",
+        "trends": [
+          {
+            "achieved": 646.0,
+            "date": "18-04-2026",
+            "target": 775.0
+          },
+          {
+            "achieved": 574.0,
+            "date": "11-04-2026",
+            "target": 550.0
+          },
+          {
+            "achieved": 719.0,
+            "date": "04-04-2026",
+            "target": 650.0
+          }
+        ]
+      },
+      {
+        "avg_achieved": 249.0,
+        "avg_target": 440.0,
+        "department": "CAD CUTBACK",
+        "trends": [
+          {
+            "achieved": 324.0,
+            "date": "18-04-2026",
+            "target": 470.0
+          },
+          {
+            "achieved": 190.0,
+            "date": "11-04-2026",
+            "target": 400.0
+          },
+          {
+            "achieved": 233.0,
+            "date": "04-04-2026",
+            "target": 450.0
+          }
+        ]
+      },
+      {
+        "avg_achieved": 0.0,
+        "avg_target": 33.333333333333336,
+        "department": " CAD SATELLITE",
+        "trends": [
+          {
+            "achieved": 0.0,
+            "date": "18-04-2026",
+            "target": 0.0
+          },
+          {
+            "achieved": 0.0,
+            "date": "11-04-2026",
+            "target": 50.0
+          },
+          {
+            "achieved": 0.0,
+            "date": "04-04-2026",
+            "target": 50.0
+          }
+        ]
+      },
+      {
+        "avg_achieved": 263.0,
+        "avg_target": 400.0,
+        "department": "FRAME CUTTING & DIPPING",
+        "trends": [
+          {
+            "achieved": 247.0,
+            "date": "18-04-2026",
+            "target": 400.0
+          },
+          {
+            "achieved": 316.0,
+            "date": "11-04-2026",
+            "target": 400.0
+          },
+          {
+            "achieved": 226.0,
+            "date": "04-04-2026",
+            "target": 400.0
+          }
+        ]
+      },
+      {
+        "avg_achieved": 271.0,
+        "avg_target": 416.6666666666667,
+        "department": "SINTERING",
+        "trends": [
+          {
+            "achieved": 296.0,
+            "date": "18-04-2026",
+            "target": 450.0
+          },
+          {
+            "achieved": 299.0,
+            "date": "11-04-2026",
+            "target": 400.0
+          },
+          {
+            "achieved": 218.0,
+            "date": "04-04-2026",
+            "target": 400.0
+          }
+        ]
+      },
+      {
+        "avg_achieved": 138.0,
+        "avg_target": 175.0,
+        "department": "FRAME GRINDING",
+        "trends": [
+          {
+            "achieved": 157.0,
+            "date": "18-04-2026",
+            "target": 175.0
+          },
+          {
+            "achieved": 169.0,
+            "date": "11-04-2026",
+            "target": 175.0
+          },
+          {
+            "achieved": 88.0,
+            "date": "04-04-2026",
+            "target": 175.0
+          }
+        ]
+      },
+      {
+        "avg_achieved": 990.0,
+        "avg_target": 1066.6666666666667,
+        "department": "METAL",
+        "trends": [
+          {
+            "achieved": 1089.0,
+            "date": "18-04-2026",
+            "target": 1100.0
+          },
+          {
+            "achieved": 923.0,
+            "date": "11-04-2026",
+            "target": 1000.0
+          },
+          {
+            "achieved": 958.0,
+            "date": "04-04-2026",
+            "target": 1100.0
+          }
+        ]
+      },
+      {
+        "avg_achieved": 1049.3333333333333,
+        "avg_target": 1133.3333333333333,
+        "department": "OPAQUE",
+        "trends": [
+          {
+            "achieved": 1077.0,
+            "date": "18-04-2026",
+            "target": 1150.0
+          },
+          {
+            "achieved": 991.0,
+            "date": "11-04-2026",
+            "target": 1050.0
+          },
+          {
+            "achieved": 1080.0,
+            "date": "04-04-2026",
+            "target": 1200.0
+          }
+        ]
+      },
+      {
+        "avg_achieved": 1395.0,
+        "avg_target": 1566.6666666666667,
+        "department": "CERAMIC LAYERING",
+        "trends": [
+          {
+            "achieved": 1323.0,
+            "date": "18-04-2026",
+            "target": 1600.0
+          },
+          {
+            "achieved": 1280.0,
+            "date": "11-04-2026",
+            "target": 1500.0
+          },
+          {
+            "achieved": 1582.0,
+            "date": "04-04-2026",
+            "target": 1600.0
+          }
+        ]
+      },
+      {
+        "avg_achieved": 1843.3333333333333,
+        "avg_target": 1966.6666666666667,
+        "department": "CONTOURING",
+        "trends": [
+          {
+            "achieved": 1816.0,
+            "date": "18-04-2026",
+            "target": 2000.0
+          },
+          {
+            "achieved": 1594.0,
+            "date": "11-04-2026",
+            "target": 1900.0
+          },
+          {
+            "achieved": 2120.0,
+            "date": "04-04-2026",
+            "target": 2000.0
+          }
+        ]
+      },
+      {
+        "avg_achieved": 1607.3333333333333,
+        "avg_target": 1966.6666666666667,
+        "department": "GLAZING",
+        "trends": [
+          {
+            "achieved": 1667.0,
+            "date": "18-04-2026",
+            "target": 2000.0
+          },
+          {
+            "achieved": 1340.0,
+            "date": "11-04-2026",
+            "target": 1900.0
+          },
+          {
+            "achieved": 1815.0,
+            "date": "04-04-2026",
+            "target": 2000.0
+          }
+        ]
+      },
+      {
+        "avg_achieved": 1371.3333333333333,
+        "avg_target": 1966.6666666666667,
+        "department": "FINAL CHECKING",
+        "trends": [
+          {
+            "achieved": 1477.0,
+            "date": "18-04-2026",
+            "target": 2000.0
+          },
+          {
+            "achieved": 1111.0,
+            "date": "11-04-2026",
+            "target": 1900.0
+          },
+          {
+            "achieved": 1526.0,
+            "date": "04-04-2026",
+            "target": 2000.0
+          }
+        ]
+      },
+      {
+        "avg_achieved": 75.0,
+        "avg_target": 66.66666666666667,
+        "department": "TEMPORARY",
+        "trends": [
+          {
+            "achieved": 85.0,
+            "date": "18-04-2026",
+            "target": 75.0
+          },
+          {
+            "achieved": 69.0,
+            "date": "11-04-2026",
+            "target": 60.0
+          },
+          {
+            "achieved": 71.0,
+            "date": "04-04-2026",
+            "target": 65.0
+          }
+        ]
+      }
+    ],
+    "B": [
+      {
+        "avg_achieved": 1494.3333333333333,
+        "avg_target": 2000.0,
+        "department": "REGISTRATION",
+        "trends": [
+          {
+            "achieved": 1476.0,
+            "date": "18-04-2026",
+            "target": 2000.0
+          },
+          {
+            "achieved": 1619.0,
+            "date": "11-04-2026",
+            "target": 1950.0
+          },
+          {
+            "achieved": 1388.0,
+            "date": "04-04-2026",
+            "target": 2050.0
+          }
+        ]
+      },
+      {
+        "avg_achieved": 373.3333333333333,
+        "avg_target": 450.0,
+        "department": "MODEL PREPARATION ",
+        "trends": [
+          {
+            "achieved": 330.0,
+            "date": "18-04-2026",
+            "target": 400.0
+          },
+          {
+            "achieved": 388.0,
+            "date": "11-04-2026",
+            "target": 400.0
+          },
+          {
+            "achieved": 402.0,
+            "date": "04-04-2026",
+            "target": 550.0
+          }
+        ]
+      },
+      {
+        "avg_achieved": 217.33333333333334,
+        "avg_target": 266.6666666666667,
+        "department": "WAX WORK ",
+        "trends": [
+          {
+            "achieved": 241.0,
+            "date": "18-04-2026",
+            "target": 275.0
+          },
+          {
+            "achieved": 213.0,
+            "date": "11-04-2026",
+            "target": 225.0
+          },
+          {
+            "achieved": 198.0,
+            "date": "04-04-2026",
+            "target": 300.0
+          }
+        ]
+      },
+      {
+        "avg_achieved": 0.0,
+        "avg_target": 0.0,
+        "department": "INVESTING",
+        "trends": [
+          {
+            "achieved": 0.0,
+            "date": "18-04-2026",
+            "target": 0.0
+          },
+          {
+            "achieved": 0.0,
+            "date": "11-04-2026",
+            "target": 0.0
+          },
+          {
+            "achieved": 0.0,
+            "date": "04-04-2026",
+            "target": 0.0
+          }
+        ]
+      },
+      {
+        "avg_achieved": 607.3333333333334,
+        "avg_target": 666.6666666666666,
+        "department": "CAD MLS",
+        "trends": [
+          {
+            "achieved": 643.0,
+            "date": "18-04-2026",
+            "target": 700.0
+          },
+          {
+            "achieved": 588.0,
+            "date": "11-04-2026",
+            "target": 650.0
+          },
+          {
+            "achieved": 591.0,
+            "date": "04-04-2026",
+            "target": 650.0
+          }
+        ]
+      },
+      {
+        "avg_achieved": 377.6666666666667,
+        "avg_target": 516.6666666666666,
+        "department": "CAD MF",
+        "trends": [
+          {
+            "achieved": 307.0,
+            "date": "18-04-2026",
+            "target": 500.0
+          },
+          {
+            "achieved": 461.0,
+            "date": "11-04-2026",
+            "target": 500.0
+          },
+          {
+            "achieved": 365.0,
+            "date": "04-04-2026",
+            "target": 550.0
+          }
+        ]
+      },
+      {
+        "avg_achieved": 187.0,
+        "avg_target": 266.6666666666667,
+        "department": "CASTING",
+        "trends": [
+          {
+            "achieved": 196.0,
+            "date": "18-04-2026",
+            "target": 275.0
+          },
+          {
+            "achieved": 169.0,
+            "date": "11-04-2026",
+            "target": 225.0
+          },
+          {
+            "achieved": 196.0,
+            "date": "04-04-2026",
+            "target": 300.0
+          }
+        ]
+      },
+      {
+        "avg_achieved": 1330.0,
+        "avg_target": 1500.0,
+        "department": "PPS",
+        "trends": [
+          {
+            "achieved": 1452.0,
+            "date": "18-04-2026",
+            "target": 1500.0
+          },
+          {
+            "achieved": 1273.0,
+            "date": "11-04-2026",
+            "target": 1400.0
+          },
+          {
+            "achieved": 1265.0,
+            "date": "04-04-2026",
+            "target": 1600.0
+          }
+        ]
+      },
+      {
+        "avg_achieved": 1128.0,
+        "avg_target": 1533.3333333333333,
+        "department": "CAD CIO",
+        "trends": [
+          {
+            "achieved": 1104.0,
+            "date": "18-04-2026",
+            "target": 1500.0
+          },
+          {
+            "achieved": 1021.0,
+            "date": "11-04-2026",
+            "target": 1400.0
+          },
+          {
+            "achieved": 1259.0,
+            "date": "04-04-2026",
+            "target": 1700.0
+          }
+        ]
+      },
+      {
+        "avg_achieved": 439.3333333333333,
+        "avg_target": 500.0,
+        "department": "3D-PRINTING (Job Cards)",
+        "trends": [
+          {
+            "achieved": 469.0,
+            "date": "18-04-2026",
+            "target": 500.0
+          },
+          {
+            "achieved": 441.0,
+            "date": "11-04-2026",
+            "target": 500.0
+          },
+          {
+            "achieved": 408.0,
+            "date": "04-04-2026",
+            "target": 500.0
+          }
+        ]
+      },
+      {
+        "avg_achieved": 80.0,
+        "avg_target": 150.0,
+        "department": "AI CAD",
+        "trends": [
+          {
+            "achieved": 79.0,
+            "date": "18-04-2026",
+            "target": 150.0
+          },
+          {
+            "achieved": 97.0,
+            "date": "11-04-2026",
+            "target": 150.0
+          },
+          {
+            "achieved": 64.0,
+            "date": "04-04-2026",
+            "target": 150.0
+          }
+        ]
+      },
+      {
+        "avg_achieved": 113.33333333333333,
+        "avg_target": 150.0,
+        "department": "CAD EMAX",
+        "trends": [
+          {
+            "achieved": 111.0,
+            "date": "18-04-2026",
+            "target": 150.0
+          },
+          {
+            "achieved": 72.0,
+            "date": "11-04-2026",
+            "target": 150.0
+          },
+          {
+            "achieved": 157.0,
+            "date": "04-04-2026",
+            "target": 150.0
+          }
+        ]
+      },
+      {
+        "avg_achieved": 494.6666666666667,
+        "avg_target": 650.0,
+        "department": "CAM MILLING",
+        "trends": [
+          {
+            "achieved": 504.0,
+            "date": "18-04-2026",
+            "target": 650.0
+          },
+          {
+            "achieved": 498.0,
+            "date": "11-04-2026",
+            "target": 625.0
+          },
+          {
+            "achieved": 482.0,
+            "date": "04-04-2026",
+            "target": 675.0
+          }
+        ]
+      },
+      {
+        "avg_achieved": 675.3333333333334,
+        "avg_target": 766.6666666666666,
+        "department": "LASERING",
+        "trends": [
+          {
+            "achieved": 668.0,
+            "date": "18-04-2026",
+            "target": 800.0
+          },
+          {
+            "achieved": 690.0,
+            "date": "11-04-2026",
+            "target": 750.0
+          },
+          {
+            "achieved": 668.0,
+            "date": "04-04-2026",
+            "target": 750.0
+          }
+        ]
+      },
+      {
+        "avg_achieved": 330.3333333333333,
+        "avg_target": 450.0,
+        "department": "CAD CUTBACK",
+        "trends": [
+          {
+            "achieved": 380.0,
+            "date": "18-04-2026",
+            "target": 450.0
+          },
+          {
+            "achieved": 331.0,
+            "date": "11-04-2026",
+            "target": 450.0
+          },
+          {
+            "achieved": 280.0,
+            "date": "04-04-2026",
+            "target": 450.0
+          }
+        ]
+      },
+      {
+        "avg_achieved": 0.0,
+        "avg_target": 0.0,
+        "department": " CAD SATELLITE",
+        "trends": [
+          {
+            "achieved": 0.0,
+            "date": "18-04-2026",
+            "target": 0.0
+          },
+          {
+            "achieved": 0.0,
+            "date": "11-04-2026",
+            "target": 0.0
+          },
+          {
+            "achieved": 0.0,
+            "date": "04-04-2026",
+            "target": 0.0
+          }
+        ]
+      },
+      {
+        "avg_achieved": 242.66666666666666,
+        "avg_target": 400.0,
+        "department": "FRAME CUTTING & DIPPING",
+        "trends": [
+          {
+            "achieved": 283.0,
+            "date": "18-04-2026",
+            "target": 400.0
+          },
+          {
+            "achieved": 233.0,
+            "date": "11-04-2026",
+            "target": 400.0
+          },
+          {
+            "achieved": 212.0,
+            "date": "04-04-2026",
+            "target": 400.0
+          }
+        ]
+      },
+      {
+        "avg_achieved": 354.6666666666667,
+        "avg_target": 400.0,
+        "department": "SINTERING",
+        "trends": [
+          {
+            "achieved": 411.0,
+            "date": "18-04-2026",
+            "target": 400.0
+          },
+          {
+            "achieved": 290.0,
+            "date": "11-04-2026",
+            "target": 400.0
+          },
+          {
+            "achieved": 363.0,
+            "date": "04-04-2026",
+            "target": 400.0
+          }
+        ]
+      },
+      {
+        "avg_achieved": 130.66666666666666,
+        "avg_target": 183.33333333333334,
+        "department": "FRAME GRINDING",
+        "trends": [
+          {
+            "achieved": 159.0,
+            "date": "18-04-2026",
+            "target": 175.0
+          },
+          {
+            "achieved": 114.0,
+            "date": "11-04-2026",
+            "target": 175.0
+          },
+          {
+            "achieved": 119.0,
+            "date": "04-04-2026",
+            "target": 200.0
+          }
+        ]
+      },
+      {
+        "avg_achieved": 553.0,
+        "avg_target": 700.0,
+        "department": "METAL",
+        "trends": [
+          {
+            "achieved": 634.0,
+            "date": "18-04-2026",
+            "target": 700.0
+          },
+          {
+            "achieved": 465.0,
+            "date": "11-04-2026",
+            "target": 700.0
+          },
+          {
+            "achieved": 560.0,
+            "date": "04-04-2026",
+            "target": 700.0
+          }
+        ]
+      },
+      {
+        "avg_achieved": 641.3333333333334,
+        "avg_target": 750.0,
+        "department": "OPAQUE",
+        "trends": [
+          {
+            "achieved": 774.0,
+            "date": "18-04-2026",
+            "target": 750.0
+          },
+          {
+            "achieved": 532.0,
+            "date": "11-04-2026",
+            "target": 750.0
+          },
+          {
+            "achieved": 618.0,
+            "date": "04-04-2026",
+            "target": 750.0
+          }
+        ]
+      },
+      {
+        "avg_achieved": 857.3333333333334,
+        "avg_target": 1383.3333333333333,
+        "department": "CERAMIC LAYERING",
+        "trends": [
+          {
+            "achieved": 919.0,
+            "date": "18-04-2026",
+            "target": 1400.0
+          },
+          {
+            "achieved": 787.0,
+            "date": "11-04-2026",
+            "target": 1300.0
+          },
+          {
+            "achieved": 866.0,
+            "date": "04-04-2026",
+            "target": 1450.0
+          }
+        ]
+      },
+      {
+        "avg_achieved": 1184.0,
+        "avg_target": 2000.0,
+        "department": "CONTOURING",
+        "trends": [
+          {
+            "achieved": 1184.0,
+            "date": "18-04-2026",
+            "target": 2000.0
+          },
+          {
+            "achieved": 1168.0,
+            "date": "11-04-2026",
+            "target": 2000.0
+          },
+          {
+            "achieved": 1200.0,
+            "date": "04-04-2026",
+            "target": 2000.0
+          }
+        ]
+      },
+      {
+        "avg_achieved": 1425.3333333333333,
+        "avg_target": 1966.6666666666667,
+        "department": "GLAZING",
+        "trends": [
+          {
+            "achieved": 1417.0,
+            "date": "18-04-2026",
+            "target": 2000.0
+          },
+          {
+            "achieved": 1409.0,
+            "date": "11-04-2026",
+            "target": 1900.0
+          },
+          {
+            "achieved": 1450.0,
+            "date": "04-04-2026",
+            "target": 2000.0
+          }
+        ]
+      },
+      {
+        "avg_achieved": 1439.6666666666667,
+        "avg_target": 1966.6666666666667,
+        "department": "FINAL CHECKING",
+        "trends": [
+          {
+            "achieved": 1365.0,
+            "date": "18-04-2026",
+            "target": 2000.0
+          },
+          {
+            "achieved": 1437.0,
+            "date": "11-04-2026",
+            "target": 1900.0
+          },
+          {
+            "achieved": 1517.0,
+            "date": "04-04-2026",
+            "target": 2000.0
+          }
+        ]
+      },
+      {
+        "avg_achieved": 73.0,
+        "avg_target": 73.33333333333333,
+        "department": "TEMPORARY",
+        "trends": [
+          {
+            "achieved": 61.0,
+            "date": "18-04-2026",
+            "target": 70.0
+          },
+          {
+            "achieved": 72.0,
+            "date": "11-04-2026",
+            "target": 70.0
+          },
+          {
+            "achieved": 86.0,
+            "date": "04-04-2026",
+            "target": 80.0
+          }
+        ]
+      }
+    ]
+  },
+  "success": true
+}
